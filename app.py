@@ -23,7 +23,7 @@ def load_data():
 df = load_data()
 
 st.title("📊 Integrated Retail Analytics Dashboard")
-st.write("Created By Tanuj Jain")
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 # ======================
 # Sidebar Filters
 # ======================
