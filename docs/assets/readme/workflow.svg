@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 174" width="960" height="174" role="img" aria-labelledby="title description" color="#172D39">
+<title id="title">Retail Analytics workflow</title>
+<desc id="description">Weekly sales → Seasonal pattern → 20-step forecast</desc>
+<rect x="0" y="0" width="960" height="174" rx="18" fill="#FBF5E8" opacity="1"/>
+<g transform="translate(142 25) scale(1)">
+<path d="M4 31H33M8 25V17M16 25V5M24 25V11M32 25V8" stroke="#424892" stroke-width="2.6" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="160" y="106" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#172D39" text-anchor="middle">Weekly sales</text>
+<text x="160" y="138" font-family="Arial, sans-serif" font-size="21" font-weight="500" fill="#485861" text-anchor="middle">143 dates</text>
+<path d="M208 43h224m-10 -8l10 8 -10 8" stroke="#424892" stroke-width="2" opacity="0.65" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(462 25) scale(1)">
+<path d="M4 4V31H33M9 23L17 15L22 19L32 6M25 6H32V13" stroke="#424892" stroke-width="2.6" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="480" y="106" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#172D39" text-anchor="middle">Seasonal pattern</text>
+<text x="480" y="138" font-family="Arial, sans-serif" font-size="21" font-weight="500" fill="#485861" text-anchor="middle">52-week period</text>
+<path d="M528 43h224m-10 -8l10 8 -10 8" stroke="#424892" stroke-width="2" opacity="0.65" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(782 25) scale(1)">
+<path d="M4 7H32V32H4ZM4 14H32M11 3V10M25 3V10M11 20H14M21 20H24M11 26H14" stroke="#424892" stroke-width="2.6" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="800" y="106" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#172D39" text-anchor="middle">20-step forecast</text>
+<text x="800" y="138" font-family="Arial, sans-serif" font-size="21" font-weight="500" fill="#485861" text-anchor="middle">Holt-Winters</text>
+</svg>

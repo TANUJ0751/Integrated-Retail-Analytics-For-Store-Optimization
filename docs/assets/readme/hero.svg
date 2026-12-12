@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-labelledby="title description" color="#172D39">
+<title id="title">Retail Analytics</title>
+<desc id="description">Weekly sales across 45 stores. · Streamlit · Plotly · statsmodels</desc>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="#FBF5E8" opacity="1"/>
+<defs><linearGradient id="wash" x1="0" x2="1" y1="0" y2=".34"><stop stop-color="#FBF5E8"/><stop offset="1" stop-color="#e0e3f5"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="url(#wash)" opacity="1"/>
+<text x="40" y="50" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#424892" text-anchor="start">SALES ALMANAC</text>
+<path d="M40 66H580M40 203H580" stroke="#424892" stroke-width="1.3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M613 28V248M637 58V37H659M893 37H915V58M637 218V239H659M893 239H915V218" stroke="#424892" stroke-width="1.6" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M635 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M645 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M655 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M665 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M675 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M685 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M695 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M705 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M715 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M725 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M735 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M745 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M755 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M775 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M785 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M795 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M805 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M815 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M825 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M835 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M845 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M855 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M865 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M875 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M885 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M895 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M905 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M915 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="139" font-family="Georgia, serif" font-size="57" font-weight="700" fill="#172D39" text-anchor="start">Retail Analytics</text>
+<text x="40" y="180" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#485861" text-anchor="start">Weekly sales across 45 stores.</text>
+<text x="107.1" y="233" font-family="Georgia, serif" font-size="19" font-weight="600" fill="#424892" text-anchor="middle">Streamlit</text>
+<text x="233.6" y="233" font-family="Georgia, serif" font-size="19" font-weight="600" fill="#424892" text-anchor="middle">Plotly</text>
+<text x="371.9" y="233" font-family="Georgia, serif" font-size="19" font-weight="600" fill="#424892" text-anchor="middle">statsmodels</text>
+<g transform="translate(646 49) scale(0.99)">
+<path d="M5 34H255" stroke="#172D39" stroke-width="1" opacity="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5 62H255" stroke="#172D39" stroke-width="1" opacity="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5 90H255" stroke="#172D39" stroke-width="1" opacity="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5 118H255" stroke="#172D39" stroke-width="1" opacity="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5 146H255" stroke="#172D39" stroke-width="1" opacity="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5.0 118.5 6.8 122.3 8.5 122.5 10.3 134.2 12.0 126.3 13.8 128.9 15.6 131.4 17.3 133.7 19.1 116.7 20.8 125.0 22.6 130.9 24.4 132.1 26.1 134.9 27.9 121.9 29.6 130.5 31.4 131.0 33.2 123.9 34.9 117.3 36.7 123.7 38.5 124.3 40.2 127.0 42.0 120.8 43.7 123.5 45.5 128.0 47.3 131.7 49.0 132.4 50.8 122.7 52.5 127.4 54.3 125.8 56.1 128.9 57.8 125.4 59.6 129.6 61.3 136.6 63.1 141.2 64.9 138.8 66.6 131.1 68.4 136.4 70.1 136.6 71.9 135.2 73.7 129.2 75.4 128.3 77.2 131.0 78.9 74.9 80.7 118.1 82.5 102.5 84.2 85.8 86.0 34.0 87.7 143.7 89.5 137.4 91.3 143.1 93.0 143.1 94.8 146.0 96.5 128.2 98.3 125.0 100.1 121.3 101.8 133.7 103.6 126.0 105.4 132.4 107.1 131.7 108.9 137.1 110.6 135.5 112.4 129.0 114.2 131.4 115.9 121.4 117.7 135.4 119.4 126.3 121.2 130.2 123.0 134.0 124.7 130.6 126.5 121.1 128.2 124.1 130.0 124.7 131.8 129.0 133.5 124.4 135.3 123.6 137.0 130.0 138.8 130.6 140.6 134.9 142.3 123.2 144.1 128.0 145.8 126.2 147.6 124.8 149.4 130.3 151.1 126.6 152.9 134.6 154.6 137.6 156.4 139.0 158.2 125.4 159.9 133.1 161.7 129.1 163.5 129.0 165.2 121.5 167.0 122.0 168.7 127.5 170.5 72.9 172.3 119.5 174.0 102.7 175.8 90.5 177.5 44.7 179.3 128.5 181.1 131.5 182.8 139.4 184.6 139.3 186.3 145.4 188.1 128.4 189.9 117.8 191.6 117.3 193.4 129.3 195.1 126.3 196.9 124.6 198.7 126.2 200.4 131.4 202.2 130.6 203.9 108.3 205.7 127.0 207.5 131.2 209.2 134.8 211.0 125.6 212.7 126.1 214.5 126.4 216.3 123.5 218.0 122.5 219.8 118.8 221.5 122.1 223.3 124.1 225.1 127.0 226.8 114.4 228.6 128.4 230.4 128.5 232.1 133.8 233.9 124.6 235.6 124.9 237.4 125.0 239.2 124.7 240.9 125.5 242.7 122.3 244.4 133.5 246.2 133.1 248.0 134.8 249.7 124.4 251.5 128.3 253.2 131.0 255.0 129.9V151H5Z" fill="#424892" opacity=".11"/>
+<path d="M5.0 118.5 6.8 122.3 8.5 122.5 10.3 134.2 12.0 126.3 13.8 128.9 15.6 131.4 17.3 133.7 19.1 116.7 20.8 125.0 22.6 130.9 24.4 132.1 26.1 134.9 27.9 121.9 29.6 130.5 31.4 131.0 33.2 123.9 34.9 117.3 36.7 123.7 38.5 124.3 40.2 127.0 42.0 120.8 43.7 123.5 45.5 128.0 47.3 131.7 49.0 132.4 50.8 122.7 52.5 127.4 54.3 125.8 56.1 128.9 57.8 125.4 59.6 129.6 61.3 136.6 63.1 141.2 64.9 138.8 66.6 131.1 68.4 136.4 70.1 136.6 71.9 135.2 73.7 129.2 75.4 128.3 77.2 131.0 78.9 74.9 80.7 118.1 82.5 102.5 84.2 85.8 86.0 34.0 87.7 143.7 89.5 137.4 91.3 143.1 93.0 143.1 94.8 146.0 96.5 128.2 98.3 125.0 100.1 121.3 101.8 133.7 103.6 126.0 105.4 132.4 107.1 131.7 108.9 137.1 110.6 135.5 112.4 129.0 114.2 131.4 115.9 121.4 117.7 135.4 119.4 126.3 121.2 130.2 123.0 134.0 124.7 130.6 126.5 121.1 128.2 124.1 130.0 124.7 131.8 129.0 133.5 124.4 135.3 123.6 137.0 130.0 138.8 130.6 140.6 134.9 142.3 123.2 144.1 128.0 145.8 126.2 147.6 124.8 149.4 130.3 151.1 126.6 152.9 134.6 154.6 137.6 156.4 139.0 158.2 125.4 159.9 133.1 161.7 129.1 163.5 129.0 165.2 121.5 167.0 122.0 168.7 127.5 170.5 72.9 172.3 119.5 174.0 102.7 175.8 90.5 177.5 44.7 179.3 128.5 181.1 131.5 182.8 139.4 184.6 139.3 186.3 145.4 188.1 128.4 189.9 117.8 191.6 117.3 193.4 129.3 195.1 126.3 196.9 124.6 198.7 126.2 200.4 131.4 202.2 130.6 203.9 108.3 205.7 127.0 207.5 131.2 209.2 134.8 211.0 125.6 212.7 126.1 214.5 126.4 216.3 123.5 218.0 122.5 219.8 118.8 221.5 122.1 223.3 124.1 225.1 127.0 226.8 114.4 228.6 128.4 230.4 128.5 232.1 133.8 233.9 124.6 235.6 124.9 237.4 125.0 239.2 124.7 240.9 125.5 242.7 122.3 244.4 133.5 246.2 133.1 248.0 134.8 249.7 124.4 251.5 128.3 253.2 131.0 255.0 129.9" stroke="#424892" stroke-width="2.4" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="255.0" cy="129.9" r="4" stroke="#424892" fill="#FBF5E8" stroke-width="2"/>
+<text x="130" y="174" font-family="monospace" font-size="11.8" font-weight="600" fill="#172D39" text-anchor="middle">WEEKLY SALES   /   143 DATES</text>
+</g>
+</svg>
